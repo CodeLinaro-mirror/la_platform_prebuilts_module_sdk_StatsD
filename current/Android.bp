@@ -27,6 +27,9 @@ prebuilt_bootclasspath_fragment {
             module: "art-bootclasspath-fragment",
         },
     ],
+    dex_preopt: {
+        profile_guided: true,
+    },
     hidden_api: {
         max_target_o_low_priority: ["hiddenapi/hiddenapi-max-target-o-low-priority.txt"],
         annotation_flags: "hiddenapi/annotation-flags.csv",
@@ -85,7 +88,7 @@ java_import {
     apex_available: ["com.android.os.statsd"],
     licenses: ["statsd-module-sdk_Android-Apache-2.0"],
     jars: ["java_systemserver_libs/snapshot/jars/are/invalid/service-statsd.jar"],
-    min_sdk_version: "30",
+    min_sdk_version: "31",
 }
 
 license {
